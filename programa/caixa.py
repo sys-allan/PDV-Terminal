@@ -30,8 +30,15 @@ print(f"{cliente}, essas sao as chave dos produtos escolha!: [roupas1],[roupas],
 print(33*"=")
 
 # escolha cliente
-escolha = "" 
 escolha_produto = estoque.keys()
 escolha_produto = input(f"{cliente},  " .strip().lower())
 
-print(f"voce escolheu {escolha_produto}, que custa" [5] ,"deseja continuar: "  )
+escolha = input(f"o valor do produto desejado e de {escolha_produto}, {cliente}, deseja continuar?: ")
+
+if escolha == cliente:
+    print(f"parabens por escolher {cliente}")
+elif cliente:
+    cliente: False
+    print("voce pode escolher outro")
+else:
+    print(f"bom final de semana {cliente}!")
